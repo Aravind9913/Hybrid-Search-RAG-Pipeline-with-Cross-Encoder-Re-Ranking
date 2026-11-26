@@ -1,26 +1,20 @@
-# Virtual environment
-venv/
-env/
-.venv/
-
-# Secret API Keys (NEVER commit to GitHub!)
+# Environment variables and secrets
 .env
 .env.*
+!.env.example
 
-# Python caches
+# Python virtual environment
+venv/
+.venv/
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
+*.py[cod]
 
-# ChromaDB local storage & generated indexes
+# ChromaDB database
 chroma_db/
-chunks.json
 
-# IDE settings
-.vscode/
-.idea/
+# PDF documents - don't upload any PDFs
+*.pdf
 
-# OS files
-Thumbs.db
-.DS_Store
+# Optional generated files
+*.log
+.ipynb_checkpoints/
